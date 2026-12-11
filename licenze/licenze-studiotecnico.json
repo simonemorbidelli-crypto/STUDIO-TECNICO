@@ -5,7 +5,7 @@
   "_nota": "I campi che iniziano con _ sono solo appunti: l'app li ignora. Questo file e' letto solo da Studio Tecnico.",
   "url_richiesta": "https://script.google.com/macros/s/AKfycbzD30yQH04gp1Av90mFsHwT_h3lvGJCIBQ7fMhKFqc2EfZfQ_fCLdT9sSLY8rA11tvf/exec",
   "_licenze": "I nomi dei titolari dei codici sono nel registro privato su Google Drive, non qui (file pubblico)",
-  "giorni_prova": 15,
+  "giorni_prova": 20,
   "scadenze": {
     "A79B-AEE0": "2026-12-31",
     "B96B-204D": "2026-12-31",
@@ -23,7 +23,7 @@
     "D0B7-9684": "2026-12-31",
     "36BD-07A6": "2026-12-31"
   },
-  "_scadenze": "Accesso gratuito fino al 31/12/2026 per i telefoni dei tester (decisione del 22/11/2026); dopo, pagamento con Google Play dentro l'app (dalla v1.50)",
+  "_scadenze": "Accesso gratuito fino al 31/12/2026 per telefoni e computer (decisione del 22/11/2026, confermata l'11/12/2026): ogni nuovo codice si scrive con scadenza 2026-12-31. Dopo, pagamento con Google Play dentro l'app (dalla v1.50)",
   "sbloccati": [
     "A17F-4C21"
   ],
@@ -40,5 +40,6 @@
       ]
     }
   },
-  "_desktop": "Studio Tecnico per Windows (dal 0.1): codice licenza -> scadenza e massimo 3 codici computer. Solo codici, mai nomi."
+  "_desktop": "Studio Tecnico per Windows (dal 0.1): codice licenza -> scadenza e massimo 3 codici computer. Solo codici, mai nomi.",
+  "_prova": "giorni_prova=20 dall'11/12/2026: un telefono nuovo ha 20 giorni dalla prima apertura (circa fino al 31/12)"
 }
